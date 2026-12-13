@@ -1,0 +1,11 @@
+{
+  "name": "spiritual-gifts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Radiant Church Spiritual Gifts Self-Assessment, saving results to Planning Center People",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test/submit.test.js"
+  }
+}
