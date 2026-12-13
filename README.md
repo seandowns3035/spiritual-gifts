@@ -2,6 +2,14 @@
 
 Radiant Church's Spiritual Gifts Self-Assessment as a web tool, hosted on Vercel. Results are written straight to the person's **Spiritual Gifts** tab in Planning Center People. No form submission and no verification email are involved.
 
+## The assessment
+
+- `index.html`, `assets/styles.css`, `assets/app.js`: the phone-friendly assessment. It has an intro, then 57 statements across 6 pages, then the results.
+- `assets/data.js`: the statements and gift descriptions, taken from the printed handout. Statement *i* scores gift *i* % 19, so each gift has three statements and scores 0–12.
+- Top gifts are ranked by total. Ties go to the gift with the higher score on its third statement (what others have seen), then to handout order.
+- Answers are kept on the person's device as they go, so they can close the app and pick up where they left off.
+- Fonts: Helvetica, the Radiant print guide's stand-in for Proxima Nova. The licensed font files are not in this public repo.
+
 ## How saving works
 
 `POST /api/submit` (see `api/submit.js`):
